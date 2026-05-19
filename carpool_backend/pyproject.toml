@@ -1,0 +1,17 @@
+[project]
+name = "carpool-dispatcher"
+version = "1.0.0"
+description = "A localized smart carpool rideshare management system"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Zachary" }
+]
+dependencies = [
+    "Django>=4.0",
+    "djangorestframework",
+    "django-cors-headers"
+]
+
+[tool.django]
+entry-point = "carpool_dispatcher.py"

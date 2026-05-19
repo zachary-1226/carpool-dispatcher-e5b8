@@ -1,0 +1,4 @@
+# Zachary's Carpool Dispatcher Dependencies
+Django>=4.0
+djangorestframework
+django-cors-headers
